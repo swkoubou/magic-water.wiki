@@ -27,7 +27,7 @@ POST   /updateStatus
 "code": "Id:String",  
 "statusCode": StatusCode:Int  
 }  
-※StatusCodeは[[API-WaterDataのstatus]]を参照
+※StatusCodeは[[Status Code]]を参照
 
 
 # 名前の更新
@@ -43,6 +43,7 @@ POST   /updateCategory
 "code": "Id:String",  
 "category": "Category Id:Int"  
 }  
+※Category Idは[[Category Id]]を参照  
 
 # 全てのデータの取得
 GET   /getAll
