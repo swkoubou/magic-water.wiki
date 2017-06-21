@@ -4,6 +4,14 @@ POST  /add
     "code": "Id:String",  
     "name": "Display name:String"  
 }  
+  
+または  
+
+{  
+    "code": "Id:String",  
+    "name": "Display name:String"  
+    "category": "Category Id:Int"  
+}
 
 # 鮮度の更新
 POST   /updateTime  
@@ -27,6 +35,13 @@ POST   /updateName
 {  
 "code": "Id:String",  
 "name": "Name:String"  
+}  
+
+# カテゴリの編集  
+POST   /updateCategory 
+{  
+"code": "Id:String",  
+"category": "Category Id:Int"  
 }  
 
 # 全てのデータの取得
