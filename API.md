@@ -45,6 +45,12 @@ POST   /updateCategory
 }  
 ※Category Idは[[Category Id]]を参照  
 
+# 特定のIdを削除  
+POST   /delete  
+{  
+"code": "Id:String"  
+}  
+
 # 全てのデータの取得
 GET   /getAll
 
